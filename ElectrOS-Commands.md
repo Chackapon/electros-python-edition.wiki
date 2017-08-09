@@ -1,0 +1,8 @@
+#.help
+Displays list of available commands
+#.info
+Displays info about EOS' version, EOScript's version, etc.
+#.bot
+Launches ChatBot
+#.import
+Launches EOScript console 
