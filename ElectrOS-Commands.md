@@ -5,4 +5,6 @@ Displays info about EOS' version, EOScript's version, etc.
 # .bot
 Launches ChatBot
 # .import
-Launches EOScript console 
+Launches EOScript console
+# .language
+Changes the language of the OS 
