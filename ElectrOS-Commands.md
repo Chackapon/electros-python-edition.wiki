@@ -4,7 +4,9 @@ Displays list of available commands
 Displays info about EOS' version, EOScript's version, etc.
 # .bot
 Launches ChatBot
-# .import
+# .code
 Launches EOScript console
 # .language
 Changes the language of the OS 
+# .import
+Imports ElectrOScript script
