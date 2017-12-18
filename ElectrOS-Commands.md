@@ -10,3 +10,5 @@ Launches EOScript console
 Changes the language of the OS 
 # .import
 Imports ElectrOScript script
+# .open
+Opens imported ElectrOScript app
